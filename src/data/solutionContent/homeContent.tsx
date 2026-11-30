@@ -21,7 +21,7 @@ const zh = {
     kicker: 'DAILY OPEN-SOURCE FIELD NOTES · 2026',
     title: <>把“用 Agent<br />写软件的工厂”<span className="whitespace-nowrap">拆成</span><br /><span className="circled">可复现的图纸</span></>,
     body: '每天只选一个开源方案，从官方资料拆解它的架构、运行链路、本地部署与安全边界。少一点功能罗列，多一点真正跑得通的证据。',
-    browse: '浏览方案库', latest: '最新：Scion v0.3.0', sketchAria: '从需求、规划、编码、测试到人工验收交付的 Agent 软件工厂流程示意图', sketchTitle: '一座 Agent 工厂的纸面模型',
+    browse: '浏览方案库', latest: '最新：SuperQode 2.35.0', sketchAria: '从需求、规划、编码、测试到人工验收交付的 Agent 软件工厂流程示意图', sketchTitle: '一座 Agent 工厂的纸面模型',
     nodes: ['需求与仓库上下文', '任务规划与角色编排', '沙箱执行与自主修正', '测试、评审与人工验收'], sketchFooter: '交付的是可运行代码，不是一段聊天记录。',
   },
   library: {
@@ -37,6 +37,7 @@ const zh = {
   },
   changelog: {
     kicker: '03 · CHANGELOG', title: '调研更新记录', entries: [
+      { date: '2026-11-29', tone: 'pink', title: '收录 SuperQode PyPI 2.35.0 · main@61b3013', body: 'HarnessSpec / FactorySpec 版本化合同、WorkOrder 有界 worker、隐藏评估器、SuperGauge 与人工签名发布；实测 venv 安装、CLI 自检与 harness init／doctor 17 项检查（B 级），真实模型交付与签名发布未执行。' },
       { date: '2026-11-28', tone: 'blue', title: '收录 Scion v0.3.0 · tag@7035829', body: 'Hub、Runtime Broker、多 harness、角色模板、Skill Bank、四类 workspace 与 Workstation／Hosted 路线；本次仅完成 C 级固定资料与源码核验，CLI、容器、真实 Agent 和模型未执行。' },
       { date: '2026-11-27', tone: 'green', title: '收录 ASE 2.1.6 · tag@8c1c959', body: 'Claude Code 工程插件、数十个技能、命名任务、Task Store、enterprise 生命周期与可选 Agent Fleet；隔离发布包、Node 22.22 CLI、MCP 列表和 Fleet 配置生成通过，真实模型与 Fleet 启动未执行。' },
       { date: '2026-11-26', tone: 'yellow', title: '收录 Loom v0.3.0 · main@fc4c0ba', body: 'Rust MCP 交付状态机、请求清单、字段组读取、TaskResult、评审修复与 .loom 恢复；脚本语法和 7 项 Python 测试通过，Release、Rust、真实模型与 Docker 未执行。' },
@@ -58,7 +59,7 @@ const en = {
     kicker: 'DAILY OPEN-SOURCE FIELD NOTES · 2026',
     title: <>Make “factories that<br />write software with Agents”<br /><span className="circled">reproducible.</span></>,
     body: 'Every day, we select one open-source solution and use official sources to map its architecture, runtime workflow, local deployment, and security boundaries. Less feature-listing, more evidence you can run.',
-    browse: 'Browse the library', latest: 'Latest: Scion v0.3.0', sketchAria: 'An Agent software factory pipeline from a requirement through planning, coding, and testing to a human-reviewed delivery', sketchTitle: 'An Agent factory, on paper',
+    browse: 'Browse the library', latest: 'Latest: SuperQode 2.35.0', sketchAria: 'An Agent software factory pipeline from a requirement through planning, coding, and testing to a human-reviewed delivery', sketchTitle: 'An Agent factory, on paper',
     nodes: ['Requirement & repository context', 'Task planning & role orchestration', 'Sandboxed implementation & self-review', 'Tests, review & human acceptance'], sketchFooter: 'Working software, not a chat log.',
   },
   library: {
@@ -74,6 +75,7 @@ const en = {
   },
   changelog: {
     kicker: '03 · CHANGELOG', title: 'Research log', entries: [
+      { date: '2026-11-29', tone: 'pink', title: 'SuperQode PyPI 2.35.0 · main@61b3013 added', body: 'Versioned HarnessSpec / FactorySpec contracts, bounded WorkOrder workers, hidden evaluators, SuperGauge, and human-signed release; venv install, CLI checks, and harness init / doctor (17 checks) passed at level B, while real-model delivery and signed release were not executed.' },
       { date: '2026-11-28', tone: 'blue', title: 'Scion v0.3.0 · tag@7035829 added', body: 'Hub, Runtime Brokers, multiple harnesses, role templates, Skill Bank, four workspace modes, and Workstation / Hosted routes; only level-C pinned documentation and source review were completed, with no CLI, container, real Agent, or model execution.' },
       { date: '2026-11-27', tone: 'green', title: 'ASE 2.1.6 · tag@8c1c959 added', body: 'Claude Code engineering plugin, dozens of skills, named tasks, Task Store, enterprise lifecycle, and optional Agent Fleet; isolated Release, Node 22.22 CLI, MCP listing, and Fleet configuration passed, while real models and Fleet startup were not executed.' },
       { date: '2026-11-26', tone: 'yellow', title: 'Loom v0.3.0 · main@fc4c0ba added', body: 'Rust MCP delivery state, request manifests, field-group reads, TaskResults, review and repair, plus .loom recovery; syntax and seven Python tests passed, while Release, Rust, real models, and Docker were not executed.' },

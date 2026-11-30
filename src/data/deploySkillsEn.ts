@@ -8,6 +8,7 @@ import omnigentDeployMarkdownEn from '../../skills/deploy/en/omnigent-deploy/SKI
 import loomDeployMarkdownEn from '../../skills/deploy/en/loom-deploy/SKILL.md?raw'
 import aseDeployMarkdownEn from '../../skills/deploy/en/ase-deploy/SKILL.md?raw'
 import scionDeployMarkdownEn from '../../skills/deploy/en/scion-deploy/SKILL.md?raw'
+import superqodeDeployMarkdownEn from '../../skills/deploy/en/superqode-deploy/SKILL.md?raw'
 import type { DeploySkill } from './deploySkills'
 
 export const openHandsDeploySkillEn: DeploySkill = {
@@ -115,4 +116,15 @@ export const scionDeploySkillEn: DeploySkill = {
   routes: [{ id: 'A', label: 'Pinned Release checks' }, { id: 'B', label: 'Local Workstation' }, { id: 'C', label: 'Roles and isolated workspaces' }, { id: 'D', label: 'Hosted Hub / HA' }],
   outline: ['00 Version contract and level-C evidence boundaries', '01 Hard prerequisites (Go / Git / Runtime)', '02 Four-route selection table', '03 Route A: pinned Release and SHA256SUMS', '04 Route B: local Workstation', '05 Route C: role templates, harness configs, and workspaces', '06 Route D: Hosted Hub / HA', '07 State, automation, and evidence gates', '08 Eight acceptance gates', '09 Troubleshooting', '10 Upgrades, backups, and cost control', '11 Security red lines and official sources'],
   content: scionDeployMarkdownEn,
+}
+
+
+export const superqodeDeploySkillEn: DeploySkill = {
+  slug: 'superqode',
+  title: 'SuperQode deployment manual',
+  description: 'An independent SKILL.md instruction set pinning PyPI 2.35.0 and main@61b3013, with level-B venv install, CLI, and harness init/doctor 17-check evidence, four install / Harness-diagnostics / WorkOrder-delivery / Factory-release routes, and credential-routing, evidence, human-signature, and troubleshooting gates.',
+  version: 'SuperQode 2.35.0 · main@61b3013', verifyDate: '2026-11-29', fileName: 'superqode-deploy-en.md', accent: 'pink',
+  routes: [{ id: 'A', label: 'Install checks' }, { id: 'B', label: 'Harness diagnostics' }, { id: 'C', label: 'WorkOrder delivery' }, { id: 'D', label: 'Factory and release' }],
+  outline: ['00 Version contract and evidence boundaries', '01 Hard prerequisites (Python 3.12-3.13 / network / credentials)', '02 Four-route selection table', '03 Route A: install and version checks', '04 Route B: HarnessSpec init and diagnostics', '05 Route C: WorkOrder delivery', '06 Route D: Factory and release governance', '07 Evidence automation gates', '08 Eight acceptance gates', '09 Troubleshooting', '10 Upgrades, backups, and cost', '11 Security red lines and official sources'],
+  content: superqodeDeployMarkdownEn,
 }

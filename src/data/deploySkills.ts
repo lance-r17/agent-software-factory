@@ -8,6 +8,7 @@ import omnigentDeployMarkdown from '../../skills/deploy/zh-CN/omnigent-deploy/SK
 import loomDeployMarkdown from '../../skills/deploy/zh-CN/loom-deploy/SKILL.md?raw'
 import aseDeployMarkdown from '../../skills/deploy/zh-CN/ase-deploy/SKILL.md?raw'
 import scionDeployMarkdown from '../../skills/deploy/zh-CN/scion-deploy/SKILL.md?raw'
+import superqodeDeployMarkdown from '../../skills/deploy/zh-CN/superqode-deploy/SKILL.md?raw'
 export type DeploySkill = {
   slug: string
   fileName: string
@@ -335,4 +336,36 @@ export const scionDeploySkill: DeploySkill = {
     '11 · 安全红线与官方来源',
   ],
   content: scionDeployMarkdown,
+}
+
+
+export const superqodeDeploySkill: DeploySkill = {
+  slug: 'superqode',
+  fileName: 'superqode-deploy.md',
+  title: 'SuperQode 部署 Skill',
+  description: 'SKILL.md 格式的独立部署指令：固定 PyPI 2.35.0 与 main@61b3013，记录 venv 安装、CLI 自检与 harness init/doctor 17 项检查的 B 级实测，内置安装核验、Harness 诊断、WorkOrder 交付、Factory 与发布四条路线，以及凭据路由、证据门禁、人工签名与故障速查。',
+  version: 'SuperQode 2.35.0 · main@61b3013',
+  verifyDate: '2026-11-29',
+  accent: 'pink',
+  routes: [
+    { id: 'A', label: '安装核验' },
+    { id: 'B', label: 'Harness 诊断' },
+    { id: 'C', label: 'WorkOrder 交付' },
+    { id: 'D', label: 'Factory 与发布' },
+  ],
+  outline: [
+    '0 · 版本合同与证据边界',
+    '1 · 硬性前置检查（Python 3.12–3.13 / 网络 / 凭据）',
+    '2 · 四条部署路线选择表',
+    '3 · 路线 A：安装与版本核验',
+    '4 · 路线 B：HarnessSpec 初始化与诊断',
+    '5 · 路线 C：WorkOrder 交付',
+    '6 · 路线 D：Factory 与发布治理',
+    '7 · 证据自动化门禁',
+    '8 · 八道验收闸门',
+    '9 · 常见故障速查',
+    '10 · 升级、备份与成本',
+    '11 · 安全红线与官方来源',
+  ],
+  content: superqodeDeployMarkdown,
 }

@@ -19,6 +19,12 @@ export type Solution = {
 
 export const solutions: Solution[] = [
   {
+    slug: 'superqode', title: 'SuperQode', subtitle: '用 HarnessSpec、WorkOrder 与 SuperGauge 把交付变成带签名的门禁流水线',
+    description: 'Apache-2.0 Harness 工程化工具链：HarnessSpec / FactorySpec 以版本化合同约束运行时与权限，WorkOrder 驱动有界 worker，隐藏评估器与 SuperGauge 治理质量，apply / merge 必须人工签名。固定 PyPI 2.35.0 · main@61b3013；实测 venv 安装、CLI 与 harness init / doctor 17 项检查（B 级），真实模型交付未执行。',
+    version: 'PyPI 2.35.0 · main@61b3013', license: 'Apache-2.0', stars: 'Harness 工程化', verifiedAt: '2026-11-29',
+    tags: ['Python 3.12–3.13', 'HarnessSpec 合同', 'SuperGauge 评估', '人工签名门禁'], category: '仓库自治', tone: 'pink',
+  },
+  {
     slug: 'scion', title: 'Scion', subtitle: '用 Hub、Runtime Broker 与隔离工作区组织异构 Agent 协作',
     description: 'Apache-2.0 多 Agent 与人员协作平台：统一身份、状态和分派，连接 Docker、Podman、Kubernetes、Cloud Run 等 Runtime；模板、Skill Bank 和四类 workspace 复用角色与隔离策略。固定 v0.3.0 · tag@7035829；本次仅 C 级文档与源码核验，CLI、容器和真实模型未运行。',
     version: 'v0.3.0 · tag@7035829', license: 'Apache-2.0', stars: '多 Agent 控制面', verifiedAt: '2026-11-28',
@@ -85,6 +91,12 @@ export const solutions: Solution[] = [
 ]
 
 export const solutionsEn: Solution[] = [
+  {
+    slug: 'superqode', title: 'SuperQode', subtitle: 'HarnessSpec, WorkOrders, and SuperGauge turn delivery into a signed, gated pipeline',
+    description: 'An Apache-2.0 harness-engineering toolchain: HarnessSpec / FactorySpec pin runtime and permissions as versioned contracts, WorkOrders drive bounded workers, hidden evaluators and SuperGauge govern quality, and apply / merge require a human signature. Pins PyPI 2.35.0 · main@61b3013; venv install, CLI, and harness init / doctor (17 checks) were tested at level B, while real-model delivery was not executed.',
+    version: 'PyPI 2.35.0 · main@61b3013', license: 'Apache-2.0', stars: 'Harness engineering', verifiedAt: '2026-11-29',
+    tags: ['Python 3.12-3.13', 'HarnessSpec contracts', 'SuperGauge evals', 'Human-signature gates'], category: '仓库自治', tone: 'pink',
+  },
   {
     slug: 'scion', title: 'Scion', subtitle: 'A Hub, Runtime Brokers, and isolated workspaces organize heterogeneous Agent collaboration',
     description: 'An Apache-2.0 collaboration platform for Agents and people: centralized identity, state, and dispatch connect to Docker, Podman, Kubernetes, Cloud Run, and other Runtimes. Templates, a Skill Bank, and four workspace modes reuse roles and isolation strategies. Pins v0.3.0 · tag@7035829; level-C documentation and source review only, with no CLI, container, or real-model execution.',

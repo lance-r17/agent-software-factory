@@ -267,6 +267,8 @@ html[lang="en"] .brand small { letter-spacing: .11em; }
 }
 .highlight-pink { position: relative; z-index: 1; white-space: nowrap; }.highlight-pink::before { content: ""; position: absolute; z-index: -1; left: -5px; right: -8px; bottom: 4px; height: .45em; background: var(--pink); transform: rotate(-1.5deg); }
 .highlight-blue { position: relative; z-index: 1; white-space: nowrap; }.highlight-blue::before { content: ""; position: absolute; z-index: -1; left: -5px; right: -8px; bottom: 4px; height: .45em; background: var(--blue); transform: rotate(-1.5deg); }
+.superqode-page .detail-hero h1 .highlight-blue { white-space: normal; box-decoration-break: clone; -webkit-box-decoration-break: clone; background: linear-gradient(transparent 62%, var(--blue) 62%); }
+.superqode-page .detail-hero h1 .highlight-blue::before { display: none; }
 .highlight-yellow { position: relative; z-index: 1; white-space: nowrap; }.highlight-yellow::before { content: ""; position: absolute; z-index: -1; left: -5px; right: -8px; bottom: 4px; height: .45em; background: var(--yellow); transform: rotate(-1.5deg); }
 .inline-arrow { width: 13px; height: 13px; display: inline-block; vertical-align: -2px; margin-inline: 2px; }
 
